@@ -55,7 +55,7 @@ I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group, Hong Ko
 * Hallucination in Vision-Language Models (VLM)
 * LLM Truthfulness and Interpretability
 
-## Contact
+## Contact Information
 
 * **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 * **GitHub:** [Vicent0205](https://github.com/Vicent0205)
