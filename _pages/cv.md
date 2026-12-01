@@ -41,7 +41,7 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-Contact
+Contact Information
 ======
 * Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 * GitHub: [Vicent0205](https://github.com/Vicent0205)
